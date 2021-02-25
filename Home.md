@@ -1,31 +1,7 @@
 Welcome to the DP-900-MicrosoftAzureDataFundamentals wiki!
-<!DOCTYPE html>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>
-            DP-900-Microsoft Azure Data Fundamentals
-        </title>
-        
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="stylesheet" href="./DP-900T0x-MicrosoftAzureDataFundamentals_files/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-        <link rel="stylesheet" href="./DP-900T0x-MicrosoftAzureDataFundamentals_files/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
-        <link rel="stylesheet" href="./DP-900T0x-MicrosoftAzureDataFundamentals_files/vs.min.css">
-        <script src="./DP-900T0x-MicrosoftAzureDataFundamentals_files/highlight.min.js.download"></script>
-        <script>hljs.initHighlightingOnLoad();</script>
-        <link rel="stylesheet" href="./DP-900T0x-MicrosoftAzureDataFundamentals_files/style.css">
-    </head>
-    <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
-        <div class="container d-flex justify-content-between">
-            <a class="my-1 title text-azure text-uppercase" href="https://github.com/waleedmir1/DP-900-MicrosoftAzureDataFundamentals/tree/main/Instructions/Walkthroughs">
-                DP-900-Microsoft Azure Data Fundamentals
-            </a>
-                    </div>
-    </nav>
-    <div class="container pb-3">
-        <main>
-            <article class="mb-5 pb-3">
-                <h1 id="content-directory">Content Directory</h1>
 
+                DP-900-Microsoft Azure Data Fundamentals
+            
 <p>Hyperlinks to each of the walkthroughs. Instructors may choose to use the walkthrough as a demonstration or a student lab.</p>
 
 <h2 id="walkthroughs">Walkthroughs</h2>
@@ -74,21 +50,4 @@ Welcome to the DP-900-MicrosoftAzureDataFundamentals wiki!
 
             </article>
         </main>
-    </div>
-    <footer class="fixed-bottom d-print-none">
-        <nav class="navbar navbar-light bg-light d-flex justify-content-around">
-            <span class="navbar-text">
-                <i class="fa fa-github" aria-hidden="true"></i>
-                <a href="https://docs.microsoft.com/en-us/learn/certifications/azure-data-fundamentals/" target="_blank" class="ml-2">
-                    MicrosoftLearning/DP-900-MicrosoftAzureDataFundamentals
-                </a>
-            </span>
-        </nav>
-    </footer>
-    <script src="./DP-900T0x-MicrosoftAzureDataFundamentals_files/jquery-3.2.1.slim.min.js.download" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="./DP-900T0x-MicrosoftAzureDataFundamentals_files/popper.min.js.download" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="./DP-900T0x-MicrosoftAzureDataFundamentals_files/bootstrap.min.js.download" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-
-
-
-</body></html>
+    
