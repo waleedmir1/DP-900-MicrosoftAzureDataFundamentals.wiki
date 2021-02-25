@@ -1,7 +1,5 @@
-Welcome to the DP-900-MicrosoftAzureDataFundamentals wiki!
-
-                DP-900-Microsoft Azure Data Fundamentals
-            
+Welcome to the DP-900-MicrosoftAzureDataFundamentals 
+           
 <p>Hyperlinks to each of the walkthroughs. Instructors may choose to use the walkthrough as a demonstration or a student lab.</p>
 
 <h2 id="walkthroughs">Walkthroughs</h2>
