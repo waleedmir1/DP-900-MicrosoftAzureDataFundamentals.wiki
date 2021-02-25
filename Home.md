@@ -46,8 +46,3 @@ Welcome to the DP-900-MicrosoftAzureDataFundamentals wiki!
 
   </tbody>
 </table>
-
-
-            </article>
-        </main>
-    
